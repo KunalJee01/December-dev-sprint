@@ -9,23 +9,61 @@
         <link rel="stylesheet" href="">
         <script src="https://cdn.tailwindcss.com"></script>
     </head>
-    <body>
-        <h1>My Name</h1>
-        <p>BTech in Mathematics and Computing,NIT Durgapur</p>
-        <h2>My Decemeber Goals</h2>
-        <ul>
-            <li>Striver's A-A Sheet</li>
-            <li>Solve 60+CF Problems</li>
-            <li>Build My First Fullstack Web App</li>
-        </ul>
-        <h2>My Links</h2>
-        <a href="https://codeforces.com/profile/kunal12307k">Codeforces</a>
-        <a href="https://leetcode.com/u/Kunal_Jee/">Leetcode</a>
-        <h3>Contact Me</h3>
-        <form>
-            <input type="text" placeholder="Enter your name"/>
-            <button type="submit">Submit</button>
-        </form>
-        <script src="" async defer></script>
-    </body>
+    <body class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center p-6 font-sans">
+    <div class="max-w-xl w-full bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-xl space-y-6">
+        <!-- Header -->
+        <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400 bg-emerald-950/60 px-3 py-1 rounded-full">
+                NIT Durgapur • MnC '29
+            </span>
+            <h1 class="text-3xl font-bold mt-3 text-white">Kunal Jee</h1>
+            <p class="text-slate-400 mt-1">
+                Building DSA, Competitive Programming, and Full-Stack Web skills during my 31-day December Sprint.
+            </p>
+        </div>
+
+        <!-- Goals -->
+        <div>
+            <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-400 mb-3">December Sprint Goals</h2>
+            <ul class="space-y-2 text-slate-200">
+                <li class="flex items-center gap-2">
+                    <span class="text-emerald-400">✓</span> Solve 115+ problems on Striver's A2Z DSA Sheet
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="text-emerald-400">✓</span> Solve 60+ Codeforces problems on CP-31 Sheet
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="text-emerald-400">✓</span> Build & deploy my first Full-Stack Next.js App
+                </li>
+            </ul>
+        </div>
+
+        <!-- Coding Profiles -->
+        <div>
+            <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-400 mb-3">Coding Profiles</h2>
+            <div class="flex flex-wrap gap-3">
+                <a href="https://codeforces.com/" target="_blank" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition">
+                    Codeforces ↗
+                </a>
+                <a href="https://leetcode.com/" target="_blank" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition">
+                    LeetCode ↗
+                </a>
+                <a href="https://github.com/KunalJee01" target="_blank" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm font-medium transition">
+                    GitHub ↗
+                </a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="pt-4 border-t border-slate-800">
+            <h3 class="text-sm font-semibold text-slate-300 mb-3">Quick Ping</h3>
+            <form class="flex gap-2">
+                <input type="text" placeholder="Say hello..." class="flex-1 bg-slate-950 border border-slate-700 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-emerald-500" />
+                <button type="submit" class="bg-emerald-600 hover:bg-emerald-500 text-white font-medium px-4 py-2 rounded-lg text-sm transition">
+                    Send
+                </button>
+            </form>
+        </div>
+    </div>
+</body>
 </html>
